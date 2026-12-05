@@ -1,0 +1,29 @@
+body {
+    /* Define a família tipográfica; sans-serif serve como alternativa genérica. */
+    font-family: Roboto, sans-serif;
+}
+
+
+.ex {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(211, 87, 128);
+    width: 200px;
+    height: 200px;
+    /* Atalho na ordem largura, estilo e cor (equivale às três propriedades da aula). */
+    border: 3px solid #000000a1;
+    border-radius: 0.5rem 12.5rem 0.5rem 10rem;
+}
+
+
+.ex2 {
+    display: inline-flex;
+    background-color: rgb(211, 87, 128);
+    width: 200px;
+    height: 200px;
+    margin-left: 5rem;
+    /* Atalho na ordem largura, estilo e cor (equivale às três propriedades da aula). */
+    border: 3px solid #000000a1;
+    border-radius: 10rem 0.5rem 12.5rem 0.5rem;
+}

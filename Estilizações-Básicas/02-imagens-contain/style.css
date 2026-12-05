@@ -1,0 +1,13 @@
+div {
+    /* A imagem será ajustada dentro desta área de proporção diferente. */
+    width: 200px;
+    height: 300px;
+    border: 4px solid blue;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Mantém a proporção e mostra a imagem inteira; pode sobrar espaço. */
+    object-position: top; /* Posiciona a imagem no topo do espaço disponível. */
+}

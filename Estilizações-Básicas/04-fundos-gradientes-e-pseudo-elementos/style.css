@@ -1,5 +1,6 @@
 body {
     background-color: black;
+    /* Cada radial-gradient é uma camada; as camadas são pintadas em ordem. */
     background-image:
         radial-gradient(
             white,
@@ -32,6 +33,7 @@ body {
         130px 270px,
         70px 100px;
 
+    /* O fundo permanece fixo enquanto o conteúdo rola. */
     background-attachment: fixed;
 
     overflow: scroll;
@@ -46,6 +48,7 @@ header {
 }
 
 .box1 {
+    /* position: relative fornece a referência para posicionar o ::before. */
     position: relative;
     z-index: 0;
     display: flex;
@@ -61,9 +64,10 @@ header {
 }
 
 .box1::before {
+    /* Pseudo-elemento decorativo: cria uma imagem sem adicionar outro nó ao HTML. */
     content: "";
     position: absolute;
-    left: 80%;
+    left: 85%;
     top: 70%;
     width: 150px;
     height: 150px;

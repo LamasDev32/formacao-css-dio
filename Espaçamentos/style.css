@@ -1,9 +1,11 @@
 .box1 {
+    /* width/height definem a caixa; margin afasta-a e padding cria espaço interno. */
     width: 25rem;
     height: 20rem;
     background-color: darkblue;
     margin: 0.5rem;
     padding: 0.5rem;
+    /* Flexbox centraliza o título e o parágrafo dentro da caixa. */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -22,11 +24,12 @@
 }
 
 .box2 {
-
+    /* Compare as dimensões e o espaçamento desta caixa com os da .box1. */
     width: 20rem;
     height: 15rem;
     background-color: lightgray;
     display: flex;
+    /* No eixo padrão (linha), os filhos ficam lado a lado e centralizados. */
     justify-content: center;
     align-items: center;
     margin: 1rem;

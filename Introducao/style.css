@@ -1,5 +1,5 @@
 * { 
-    /* Seletor Universal */
+    /* Seletor universal: remove espaçamentos padrão e facilita o cálculo das dimensões. */
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -11,7 +11,7 @@ html, body {
 }
 
 header { 
-    /* Seletor Elemento */
+    /* Seletor de elemento: aplica o fundo ao cabeçalho inteiro. */
     background-image: linear-gradient(rgba(0, 0, 0, 0.623), rgb(0, 0, 0));
 }
 
@@ -25,7 +25,7 @@ h1 {
 }
 
 .menu ul { 
-    /* Seletor de Classe Combinado com seleção por Elemento */
+    /* Seletor combinado: alcança a lista ul dentro do elemento com classe menu. */
     background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0.658));
     display: flex;
     justify-content: center;
@@ -48,24 +48,24 @@ h1 {
 }
 
 .menu ul li a:hover {
+    /* :hover aplica o estilo enquanto o ponteiro está sobre o link. */
     color: #fff;
     font-size: 1.1rem;
 }
 
 #link { 
-    /* Seletor ID */
+    /* Seletor de ID: seleciona o link que tem id="link" no HTML. */
     color: #fff;
 }
 
-/* 
-
-Seletor por atributo
+/*
+Seletor por atributo: [title] selecionaria links que possuem o atributo title.
 .menu a[title] {
     color: red; 
 }
-
 */
 
+/* Uma regra agrupada aplica as mesmas declarações a mais de um seletor. */
 h2, p, h3 {
     margin: 1rem;
     color: rgb(6, 6, 92);
@@ -76,6 +76,7 @@ section, .text {
 }
 
 #second .text {
+    /* Flexbox em coluna; end alinha o conteúdo no fim dos eixos correspondentes. */
     display: flex;
     flex-direction: column;
     justify-content: end;
