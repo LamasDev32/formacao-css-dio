@@ -1,15 +1,25 @@
 body {
-    width: 300px;
-    height: 300px;
     background-color: black;
     background-image:
-        radial-gradient(white, rgba(255, 255, 255, 0.2) 2px, transparent 40px),
-        radial-gradient(white, rgba(255, 255, 255, 0.15) 1px, transparent 30px),
-        radial-gradient(white, rgba(255, 255, 255, 0.1) 2px, transparent 40px),
+        radial-gradient(
+            white,
+            rgba(255, 255, 255, 0.2) 0.125rem,
+            transparent 2.5rem
+        ),
+        radial-gradient(
+            white,
+            rgba(255, 255, 255, 0.15) 1px,
+            transparent 1.875rem
+        ),
+        radial-gradient(
+            white,
+            rgba(255, 255, 255, 0.1) 0.125rem,
+            transparent 2.5rem
+        ),
         radial-gradient(
             rgba(255, 255, 255, 0.4),
-            rgba(255, 255, 255, 0.1) 2px,
-            transparent 30px
+            rgba(255, 255, 255, 0.1) 0.125rem,
+            transparent 1.875rem
         );
     background-size:
         550px 550px,
@@ -21,19 +31,45 @@ body {
         40px 60px,
         130px 270px,
         70px 100px;
-    
+
+    background-attachment: fixed;
+
+    overflow: scroll;
+
     color: #fff;
 }
 
-div {
-    width: 400px;
-    height: 400px;
-    margin: 2rem;
-    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/071/063/668/small_2x/computer-microchip-technology-with-interconnected-network-lines-free-photo.jpg);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-clip: border-box;
-    border: 1px solid rgba(255, 0, 0, 0.651);
+header {
+    background-color: rgba(0, 255, 213, 0.363);
     text-align: center;
+    border-radius: 0.3rem;
+}
+
+.box1 {
+    position: relative;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 43rem;
+    height: 20rem;
+    margin: 2rem;
+    background-color: rgba(112, 84, 84, 0.527);
+    border: 0.5rem dashed rgba(0, 255, 242, 0.295);
+    text-align: center;
+    border-radius: 1rem;
+}
+
+.box1::before {
+    content: "";
+    position: absolute;
+    left: 80%;
+    top: 70%;
+    width: 150px;
+    height: 150px;
+    transform: translate(-50%, -50%);
+    background: url(https://static.vecteezy.com/system/resources/thumbnails/071/063/668/small_2x/computer-microchip-technology-with-interconnected-network-lines-free-photo.jpg) center / cover no-repeat;
+    border-radius: 1rem; /* ou 50% para círculo */
+    z-index: -1;
+    pointer-events: none;
 }
