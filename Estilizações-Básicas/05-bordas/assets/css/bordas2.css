@@ -1,0 +1,25 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.exemplo {
+    background-color: black;
+    border: 30px solid;
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+}
+
+#exemplo-1 {
+    border-image-source: url(https://mdn.github.io/css-examples/tools/border-image-generator/border-image-2.png);
+}
+
+#exemplo-2 {
+    border-image-source: linear-gradient(to right, rgb(0, 255, 221), rgba(150, 150, 12, 0.678));
+}
+
+h3 {
+    text-align: center;
+}
